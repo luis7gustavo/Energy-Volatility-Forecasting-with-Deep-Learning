@@ -1,0 +1,35 @@
+# ──────────────────────────────────────────────────────────────────
+# Energy Volatility Forecasting — DL
+# requirements.txt
+# ──────────────────────────────────────────────────────────────────
+
+# Core scientific stack
+numpy>=1.24,<2.0
+pandas>=2.0
+scipy>=1.11
+
+# Data collection
+yfinance>=0.2.36
+
+# Machine learning utilities
+scikit-learn>=1.3
+
+# Deep learning (CPU-only; for GPU swap to torch with CUDA wheels)
+torch>=2.1
+# If you have a CUDA GPU, replace the line above with:
+# --index-url https://download.pytorch.org/whl/cu121
+# torch==2.2.0
+
+# Visualisation
+matplotlib>=3.7
+seaborn>=0.13
+
+# Streamlit app
+streamlit>=1.32
+
+# Notebook
+jupyter>=1.0
+ipykernel>=6.0
+
+# Optional: progress bars in notebooks
+tqdm>=4.66
